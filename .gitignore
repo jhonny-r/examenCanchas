@@ -21,3 +21,23 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Archivos adicionales del backend
+backend/node_modules/
+backend/.env
+backend/logs/
+*.log
+
+# IDE y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Base de datos local (si usas sqlite)
+*.sqlite
+*.db
+
+# Archivos temporales
+*.tmp
+*.temp
